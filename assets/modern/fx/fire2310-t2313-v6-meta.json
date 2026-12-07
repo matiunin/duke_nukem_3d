@@ -1,0 +1,139 @@
+{
+ "fire2310-t2313-v6": {
+  "tile": 2313,
+  "base": "FIRE series 2310-2323 (+3) v6",
+  "scale": 8,
+  "iou_smooth": 0.984,
+  "iou_nn": 0.9731,
+  "com_alpha_shift_px": 0.035,
+  "com_lum_shift_px": 0.064,
+  "hue_delta_deg": -0.07,
+  "sat_delta": 0.06,
+  "vanilla": {
+   "lum": 182.5,
+   "lum_std": 39.2,
+   "p10": 115.4,
+   "p90": 218.8,
+   "H": 35.1,
+   "S": 61.4
+  },
+  "v6": {
+   "lum": 182.4,
+   "lum_std": 37.7,
+   "p10": 115.2,
+   "p90": 219.4,
+   "H": 35.0,
+   "S": 61.4
+  },
+  "local_contrast_16px": {
+   "centre": {
+    "vanilla_std": 8.28,
+    "remaster_std": 8.61,
+    "ratio": 1.039,
+    "px": 102039
+   },
+   "left flank": {
+    "vanilla_std": 9.52,
+    "remaster_std": 8.97,
+    "ratio": 0.942,
+    "px": 28156
+   },
+   "lower right": {
+    "vanilla_std": 6.79,
+    "remaster_std": 7.17,
+    "ratio": 1.055,
+    "px": 34402
+   },
+   "upper middle": {
+    "vanilla_std": 12.36,
+    "remaster_std": 12.57,
+    "ratio": 1.017,
+    "px": 34826
+   },
+   "all interior": {
+    "vanilla_std": 9.03,
+    "remaster_std": 9.12,
+    "ratio": 1.01,
+    "px": 121014
+   }
+  },
+  "lowpass_lum_diff_sigma3px": {
+   "centre": {
+    "mean_diff": -0.53,
+    "mean_abs_diff": 0.6,
+    "px": 102039
+   },
+   "left flank": {
+    "mean_diff": -0.46,
+    "mean_abs_diff": 0.61,
+    "px": 28156
+   },
+   "lower right": {
+    "mean_diff": -0.54,
+    "mean_abs_diff": 0.59,
+    "px": 34402
+   },
+   "upper middle": {
+    "mean_diff": -0.49,
+    "mean_abs_diff": 0.61,
+    "px": 34826
+   },
+   "edge band": {
+    "mean_diff": 0.3,
+    "mean_abs_diff": 1.01,
+    "px": 35735
+   },
+   "all interior": {
+    "mean_diff": -0.52,
+    "mean_abs_diff": 0.61,
+    "px": 121014
+   }
+  },
+  "mottling_amp": 1.125,
+  "shared_field": {
+   "key": 2311,
+   "key_file": "fire2310-t2311-v5.png",
+   "frame_distance": 2,
+   "field_shift_px_xy": [
+    0.0,
+    -6.0
+   ],
+   "flow_warp_px": 1.8
+  },
+  "tips": 1,
+  "dots": 1,
+  "recipe": "dsg_fire_series_v6.fire_v6 = dsg_fx_v5.fire_v5 + shared key field + high-pass patches + low-pass tone correction + dark-chain break + tips/dots",
+  "params": {
+   "P5": {
+    "s": 0.95,
+    "deep": 0.04,
+    "floorL": 130.0,
+    "dsh": -0.06,
+    "thin": 0.44,
+    "thick": 0.28,
+    "dsig": 0.36,
+    "minsz": 2,
+    "rimmix": 0.0
+   },
+   "V6": {
+    "kb": [
+     0.12,
+     0.45
+    ],
+    "ampmod": 0.75,
+    "hp": true,
+    "lpcorr": 0.85,
+    "tips": true,
+    "dots": true,
+    "darkbreak": true,
+    "holemax": 250,
+    "dot_r": 0.3,
+    "tip_len": 0.65,
+    "tip_w": 0.4
+   },
+   "SHIFT": 3.0,
+   "WARP": 0.9,
+   "LP_SIG": 3.0
+  }
+ }
+}

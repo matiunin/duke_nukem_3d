@@ -66,3 +66,4 @@ Files in `fx/`. Method: deterministic procedural upscale of the vanilla tile; si
 | fx/ | coolexplosion1-t1369-v6.1 (+zones) | COOLEXPLOSION1 1360 +9 |
 | fx/ | fire2310-t2311-v5 (+edge-compare) | FIRE 2310 +1 |
 | fx/ | watersplash2-t1384-v7 | WATERSPLASH2 1380 +4 (1384) |
+| fx/ | fire2310-t2310/t2312/t2313/t2314-v6 (+batch1 contact, GIFs) | FIRE 2310 +0, +2..+4 |
