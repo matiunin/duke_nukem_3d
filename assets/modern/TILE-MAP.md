@@ -65,3 +65,4 @@ Files in `fx/`. Method: deterministic procedural upscale of the vanilla tile; si
 | duke/ | duke-walk f0-t1425-v5, f1-t1430-v6, f2-t1435-v5, f3-t1440-v6 | APLAYER walk frames |
 | fx/ | coolexplosion1-t1369-v6.1 (+zones) | COOLEXPLOSION1 1360 +9 |
 | fx/ | fire2310-t2311-v5 (+edge-compare) | FIRE 2310 +1 |
+| fx/ | watersplash2-t1384-v7 | WATERSPLASH2 1380 +4 (1384) |

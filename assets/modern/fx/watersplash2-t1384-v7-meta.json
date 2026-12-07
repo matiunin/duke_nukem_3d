@@ -1,0 +1,49 @@
+{
+ "watersplash2-t1384-v7": {
+  "tile": 1384,
+  "base": "WATERSPLASH2 1380 (+4) = NAMES.H 1384 v7 (tone only on v6)",
+  "scale": 12,
+  "iou_smooth": 1.0,
+  "iou_nn": 0.9253,
+  "com_alpha_shift_px": 0.083,
+  "com_lum_shift_px": 0.119,
+  "hue_delta_deg": -0.11,
+  "sat_delta": 0.22,
+  "vanilla": {
+   "lum": 68.2,
+   "lum_std": 25.0,
+   "p10": 40.3,
+   "p90": 104.5,
+   "H": 224.5,
+   "S": 49.3
+  },
+  "v7": {
+   "lum": 77.6,
+   "lum_std": 32.1,
+   "p10": 40.6,
+   "p90": 123.0,
+   "H": 224.4,
+   "S": 49.5
+  },
+  "v6_stats": {
+   "lum": 78.1,
+   "lum_std": 36.1,
+   "p10": 37.6,
+   "p90": 136.5,
+   "H": 224.5,
+   "S": 49.3
+  },
+  "texture_coverage_pct": 24.6,
+  "tone_params": {
+   "K": 88,
+   "r": 0.36,
+   "gam": 0.95,
+   "amp": 0.2,
+   "dk": 1.0,
+   "rag": 0.18,
+   "bl": 0.9
+  },
+  "iou_note": "iou_smooth is vs the v6 mask (identical mask)",
+  "bright_points": 2
+ }
+}
