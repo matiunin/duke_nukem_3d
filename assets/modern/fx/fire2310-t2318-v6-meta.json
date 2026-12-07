@@ -1,0 +1,151 @@
+{
+ "fire2310-t2318-v6": {
+  "tile": 2318,
+  "base": "FIRE series 2310-2323 (+8) v6",
+  "scale": 8,
+  "iou_smooth": 0.9735,
+  "iou_nn": 0.9592,
+  "com_alpha_shift_px": 0.093,
+  "com_lum_shift_px": 0.056,
+  "hue_delta_deg": -0.05,
+  "sat_delta": -0.46,
+  "vanilla": {
+   "lum": 173.5,
+   "lum_std": 45.4,
+   "p10": 96.3,
+   "p90": 218.8,
+   "H": 34.3,
+   "S": 65.2
+  },
+  "v6": {
+   "lum": 174.0,
+   "lum_std": 42.9,
+   "p10": 98.8,
+   "p90": 219.2,
+   "H": 34.2,
+   "S": 64.7
+  },
+  "local_contrast_16px": {
+   "centre": {
+    "vanilla_std": 6.8,
+    "remaster_std": 6.99,
+    "ratio": 1.027,
+    "px": 76412
+   },
+   "left flank": {
+    "vanilla_std": 7.15,
+    "remaster_std": 6.22,
+    "ratio": 0.87,
+    "px": 16116
+   },
+   "lower right": {
+    "vanilla_std": 7.16,
+    "remaster_std": 7.29,
+    "ratio": 1.018,
+    "px": 42542
+   },
+   "upper middle": {
+    "vanilla_std": 11.65,
+    "remaster_std": 10.97,
+    "ratio": 0.942,
+    "px": 11655
+   },
+   "all interior": {
+    "vanilla_std": 7.83,
+    "remaster_std": 7.73,
+    "ratio": 0.988,
+    "px": 99954
+   }
+  },
+  "lowpass_lum_diff_sigma3px": {
+   "centre": {
+    "mean_diff": -0.88,
+    "mean_abs_diff": 0.93,
+    "px": 76412
+   },
+   "left flank": {
+    "mean_diff": -0.66,
+    "mean_abs_diff": 0.79,
+    "px": 16116
+   },
+   "lower right": {
+    "mean_diff": -0.86,
+    "mean_abs_diff": 0.94,
+    "px": 42542
+   },
+   "upper middle": {
+    "mean_diff": -0.75,
+    "mean_abs_diff": 1.0,
+    "px": 11655
+   },
+   "edge band": {
+    "mean_diff": 0.1,
+    "mean_abs_diff": 1.42,
+    "px": 54569
+   },
+   "all interior": {
+    "mean_diff": -0.9,
+    "mean_abs_diff": 0.99,
+    "px": 99954
+   }
+  },
+  "mottling_amp": 1.125,
+  "shared_field": {
+   "key": 2311,
+   "key_file": "fire2310-t2311-v5.png",
+   "frame_distance": 7,
+   "field_shift_px_xy": [
+    0.0,
+    -21.0
+   ],
+   "flow_warp_px": 6.3,
+   "loop": {
+    "d_forward": 7,
+    "shift_forward_px": -21.0,
+    "crossfade_weight_to_backward": 0.0,
+    "d_backward": null,
+    "shift_backward_px": null,
+    "warp_cap_frames": 3
+   },
+   "field_outside_key_canvas_frac": {
+    "opaque": 0.0,
+    "textured_interior": 0.0
+   }
+  },
+  "tips": 2,
+  "dots": 2,
+  "recipe": "dsg_fire_series_v6.fire_v6 = dsg_fx_v5.fire_v5 + shared key field + high-pass patches + low-pass tone correction + dark-chain break + tips/dots ; loop: dsg_fire_series_v6_loop.fields_loop (crossfade 2320-2323 to pre-2310 state, warp capped at 3 frames)",
+  "params": {
+   "P5": {
+    "s": 0.95,
+    "deep": 0.04,
+    "floorL": 130.0,
+    "dsh": -0.06,
+    "thin": 0.44,
+    "thick": 0.28,
+    "dsig": 0.36,
+    "minsz": 2,
+    "rimmix": 0.0
+   },
+   "V6": {
+    "kb": [
+     0.12,
+     0.45
+    ],
+    "ampmod": 0.75,
+    "hp": true,
+    "lpcorr": 0.85,
+    "tips": true,
+    "dots": true,
+    "darkbreak": true,
+    "holemax": 250,
+    "dot_r": 0.3,
+    "tip_len": 0.65,
+    "tip_w": 0.4
+   },
+   "SHIFT": 3.0,
+   "WARP": 0.9,
+   "LP_SIG": 3.0
+  }
+ }
+}
