@@ -1,0 +1,46 @@
+{
+ "coolexplosion1-t1369-v6.1": {
+  "tile": 1369,
+  "base": "COOLEXPLOSION1 1360 (+9)",
+  "iou_smooth": 0.9826,
+  "iou_smooth_ref": "alpha>0.5 vs bicubic-upscaled vanilla mask>0.5",
+  "iou_nn": 0.9686,
+  "alpha_area_ratio": 1.006,
+  "com_alpha_shift_px": 0.043,
+  "com_lum_shift_px": 0.132,
+  "blockiness_grid8": 1.072,
+  "small_holes_kept": "85/85",
+  "vanilla": {
+   "lum": 80.4,
+   "lum_std": 57.4,
+   "p10": 20.7,
+   "p90": 175.2,
+   "H": 107.1,
+   "S": 56.4
+  },
+  "new": {
+   "lum": 81.2,
+   "lum_std": 57.0,
+   "p10": 20.3,
+   "p90": 174.0,
+   "H": 104.8,
+   "S": 54.3
+  },
+  "cover": 0.214,
+  "n_clumps": 639,
+  "clump_d_px": {
+   "p10": 6.3,
+   "p50": 7.8,
+   "p90": 10.4,
+   "max": 11.9
+  },
+  "highlights": 23,
+  "stroke_len_px": {
+   "min": 13.1,
+   "max": 19.7
+  },
+  "alpha_changed_vs_v4_pct": 0.988,
+  "alpha_changed_in_tongue_zone_pct": 92.4,
+  "script": "tools/vm_v19_1.py"
+ }
+}

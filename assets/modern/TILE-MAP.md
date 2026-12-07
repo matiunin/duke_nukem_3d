@@ -63,3 +63,4 @@ Files in `fx/`. Method: deterministic procedural upscale of the vanilla tile; si
 | menu/ | logo-v2, menubar-v3, menuscreen-v3, dukenukem-v4, threedee-v4.1 | LOGO 2485, MENUBAR 2457, MENUSCREEN 2456, DUKENUKEM 2497, THREEDEE 2498 |
 | fonts/ | bigalphanum-v2.1, minifont-v2.1, threebyfive-v2.1 (+NOTES-v2.1, NOTES-v2.1-ids) | BIGALPHANUM, MINIFONT 3072+ (without 3135), THREEBYFIVE 3010..3021 |
 | duke/ | duke-walk f0-t1425-v5, f1-t1430-v6, f2-t1435-v5, f3-t1440-v6 | APLAYER walk frames |
+| fx/ | coolexplosion1-t1369-v6.1 (+zones) | COOLEXPLOSION1 1360 +9 |
