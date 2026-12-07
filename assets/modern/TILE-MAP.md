@@ -50,3 +50,16 @@ Files in `fx/`. Method: deterministic procedural upscale of the vanilla tile; si
 | `fx/smallsmoke-v2.png` | `SMALLSMOKE` **2329** | **PASS** |
 | `fx/shrinkspark-v2.png` | `SHRINKSPARK` **1646** | **PASS** |
 | `fx/fire-v2.png` | `FIRE` **2271** | **PASS** |
+
+## PASS batch after 78c4374 (2026-12-07)
+
+| Folder | Files | Tiles (NAMES.H) |
+|---|---|---|
+| fx/ | rpgmuzzleflash-t2545/t2546-v1 | RPGMUZZLEFLASH 2545, +1 |
+| fx/ | rpg-rocket t2605-v3, t2606-v2, t2607-v2, t2608-v4, t2609-v2, t2610-v2, t2611-v1, t2612-v1 | RPG 2605..2612 |
+| fx/ | watersplash2-t1380..t1383-v1 | WATERSPLASH2 1380..1383 |
+| fx/ | shotspark1-t2597/t2598-v1 | SHOTSPARK1 2595 +2, +3 |
+| fx/ | smallsmoke-t2330..t2332-v3 | SMALLSMOKE 2329 +1..+3 |
+| menu/ | logo-v2, menubar-v3, menuscreen-v3, dukenukem-v4, threedee-v4.1 | LOGO 2485, MENUBAR 2457, MENUSCREEN 2456, DUKENUKEM 2497, THREEDEE 2498 |
+| fonts/ | bigalphanum-v2.1, minifont-v2.1, threebyfive-v2.1 (+NOTES-v2.1, NOTES-v2.1-ids) | BIGALPHANUM, MINIFONT 3072+ (without 3135), THREEBYFIVE 3010..3021 |
+| duke/ | duke-walk f0-t1425-v5, f1-t1430-v6, f2-t1435-v5, f3-t1440-v6 | APLAYER walk frames |
