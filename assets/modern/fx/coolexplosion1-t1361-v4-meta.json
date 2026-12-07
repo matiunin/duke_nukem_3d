@@ -1,0 +1,135 @@
+{
+ "coolexplosion1-t1361-v4": {
+  "tile": 1361,
+  "base": "COOLEXPLOSION1 1360 (+1)",
+  "iou_smooth": 0.9907,
+  "iou_smooth_ref": "alpha>0.5 vs bicubic-upscaled vanilla mask>0.5",
+  "iou_nn": 0.9817,
+  "alpha_area_ratio": 1.005,
+  "com_alpha_shift_px": 0.03,
+  "com_lum_shift_px": 0.209,
+  "blockiness_grid8": 0.997,
+  "small_holes_kept": "6/6",
+  "vanilla": {
+   "lum": 108.0,
+   "lum_std": 59.9,
+   "p10": 51.9,
+   "p90": 227.7,
+   "H": 154.9,
+   "S": 38.7
+  },
+  "new": {
+   "lum": 107.8,
+   "lum_std": 60.2,
+   "p10": 51.9,
+   "p90": 228.1,
+   "H": 156.9,
+   "S": 32.5
+  },
+  "scale": 0.5,
+  "cover": 0.211,
+  "n_clumps": 200,
+  "clump_d_px": {
+   "p10": 3.3,
+   "p50": 4.0,
+   "p90": 5.2
+  },
+  "ring_debug": {
+   "Fn_mean": 0.079
+  },
+  "highlights": 3,
+  "stroke_debug": {
+   "brown_px": 183,
+   "sector_light_px": 61,
+   "thr": 81.1
+  },
+  "stroke_levels": {
+   "0.5": 1,
+   "0.75": 1,
+   "1.0": 1
+  },
+  "stroke_len_px": {
+   "min": 6.5,
+   "max": 8.3
+  },
+  "sector_gain_params": [
+   0.01,
+   0.047,
+   0.153,
+   0.019,
+   0.01
+  ],
+  "attached_tongue_alpha_changed_pct": 0.0,
+  "centre_px": [
+   10.68,
+   9.61
+  ],
+  "sectors_van_new": {
+   "top": [
+    85.4,
+    84.9
+   ],
+   "left": [
+    84.9,
+    84.4
+   ],
+   "bottom": [
+    81.5,
+    81.0
+   ],
+   "right": [
+    81.8,
+    81.3
+   ]
+  },
+  "centres": {
+   "core": {
+    "van": [
+     10.69,
+     9.63
+    ],
+    "new": [
+     10.63,
+     9.6
+    ],
+    "shift": 0.063
+   },
+   "ring": {
+    "van": [
+     11.59,
+     11.31
+    ],
+    "new": [
+     11.58,
+     11.27
+    ],
+    "shift": 0.041
+   }
+  },
+  "blockiness_zones": {
+   "all": 0.997,
+   "core": 0.573,
+   "torus": 0.841,
+   "ring": 0.933,
+   "ring_inner": 1.008,
+   "edge": 1.55
+  },
+  "core_rgb_footprint": {
+   "van": [
+    229.9,
+    224.5,
+    228.5
+   ],
+   "new": [
+    229.4,
+    224.1,
+    228.0
+   ]
+  },
+  "ring_rebuild": null,
+  "ring_thickness_8sect": null,
+  "tone_match": "split ring/non-ring",
+  "script": "tools/vm_v23.py",
+  "file": "coolexplosion1-t1361-v4.png"
+ }
+}

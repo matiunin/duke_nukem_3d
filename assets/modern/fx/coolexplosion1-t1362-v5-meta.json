@@ -1,0 +1,204 @@
+{
+ "coolexplosion1-t1362-v5": {
+  "tile": 1362,
+  "base": "COOLEXPLOSION1 1360 (+2)",
+  "iou_smooth": 0.9461,
+  "iou_smooth_ref": "alpha>0.5 vs bicubic-upscaled vanilla mask>0.5",
+  "iou_nn": 0.9281,
+  "alpha_area_ratio": 0.953,
+  "com_alpha_shift_px": 0.014,
+  "com_lum_shift_px": 0.001,
+  "blockiness_grid8": 0.989,
+  "small_holes_kept": "0/0",
+  "vanilla": {
+   "lum": 96.8,
+   "lum_std": 66.4,
+   "p10": 19.3,
+   "p90": 220.8,
+   "H": 214.9,
+   "S": 47.1
+  },
+  "new": {
+   "lum": 98.0,
+   "lum_std": 67.2,
+   "p10": 19.4,
+   "p90": 226.1,
+   "H": 193.6,
+   "S": 43.4
+  },
+  "scale": 0.58,
+  "cover": 0.194,
+  "n_clumps": 72,
+  "clump_d_px": {
+   "p10": 3.7,
+   "p50": 4.6,
+   "p90": 6.1
+  },
+  "ring_debug": {
+   "Fn_mean": 0.329
+  },
+  "highlights": 1,
+  "stroke_debug": {
+   "brown_px": 77,
+   "sector_light_px": 30,
+   "thr": 101.0
+  },
+  "stroke_levels": {
+   "0.5": 0,
+   "0.75": 0,
+   "1.0": 1
+  },
+  "stroke_len_px": {
+   "min": 7.6,
+   "max": 7.6
+  },
+  "sector_gain_params": [
+   0.038,
+   0.066,
+   0.132,
+   0.0,
+   0.0
+  ],
+  "attached_tongue_alpha_changed_pct": 0.589,
+  "centre_px": [
+   15.57,
+   12.51
+  ],
+  "sectors_van_new": {
+   "top": [
+    106.2,
+    107.0
+   ],
+   "left": [
+    105.3,
+    103.7
+   ],
+   "bottom": [
+    100.5,
+    101.0
+   ],
+   "right": [
+    99.2,
+    97.7
+   ]
+  },
+  "centres": {
+   "core": {
+    "van": [
+     15.49,
+     12.46
+    ],
+    "new": [
+     15.49,
+     12.47
+    ],
+    "shift": 0.009
+   },
+   "ring": {
+    "van": [
+     15.36,
+     12.79
+    ],
+    "new": [
+     15.36,
+     12.79
+    ],
+    "shift": 0.003
+   }
+  },
+  "blockiness_zones": {
+   "all": 0.989,
+   "core": 0.682,
+   "torus": 0.763,
+   "ring": 0.7,
+   "ring_inner": 0.751,
+   "edge": 1.312
+  },
+  "core_rgb_footprint": {
+   "van": [
+    226.2,
+    220.5,
+    224.5
+   ],
+   "new": [
+    225.6,
+    220.0,
+    223.9
+   ]
+  },
+  "ring_rebuild": {
+   "gap_frac": 0.0,
+   "navy_px": 94,
+   "navy_outer": 29,
+   "navy_inner": 65,
+   "ring_nonblue_px_recoloured": 29,
+   "dash_len_scale": 0.697,
+   "holes": 0,
+   "axis_rgb": [
+    104.80000305175781,
+    127.19999694824219,
+    178.39999389648438
+   ],
+   "body_rgb": [
+    65.5,
+    80.19999694824219,
+    118.0999984741211
+   ],
+   "navy_rgb": [
+    23.100000381469727,
+    17.200000762939453,
+    75.30000305175781
+   ],
+   "body_alpha": 0.58,
+   "axis_width_src_px": 1.5,
+   "thick_k_range": [
+    0.859,
+    1.153
+   ]
+  },
+  "ring_thickness_8sect": {
+   "van": {
+    "E": 27.1,
+    "SE": 20.5,
+    "S": 24.0,
+    "SW": 23.1,
+    "W": 25.8,
+    "NW": 25.7,
+    "N": 23.1,
+    "NE": 23.1
+   },
+   "van_median": 23.6,
+   "new": {
+    "E": 27.8,
+    "SE": 21.1,
+    "S": 24.7,
+    "SW": 23.9,
+    "W": 26.6,
+    "NW": 26.6,
+    "N": 23.8,
+    "NE": 23.7
+   },
+   "new_median": 24.3,
+   "ratio": 1.03,
+   "ratio_8": [
+    1.026,
+    1.029,
+    1.029,
+    1.035,
+    1.031,
+    1.035,
+    1.03,
+    1.026
+   ],
+   "new_median_alpha_weighted": 21.9
+  },
+  "ring_shares": {
+   "ring_navy_share_vanilla": 0.332,
+   "ring_navy_share_v5": 0.333,
+   "rel": 0.001
+  },
+  "tone_match": "split ring/non-ring",
+  "script": "tools/vm_v24.py",
+  "file": "coolexplosion1-t1362-v5.png"
+ }
+}
