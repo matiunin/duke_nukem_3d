@@ -1,0 +1,73 @@
+{
+ "fire2310-t2311-v5": {
+  "tile": 2311,
+  "base": "FIRE series 2310-2323 (+1) v5",
+  "scale": 8,
+  "iou_smooth": 0.9768,
+  "iou_nn": 0.9641,
+  "com_alpha_shift_px": 0.092,
+  "com_lum_shift_px": 0.051,
+  "hue_delta_deg": -0.09,
+  "sat_delta": -0.14,
+  "vanilla": {
+   "lum": 182.5,
+   "lum_std": 41.2,
+   "p10": 104.8,
+   "p90": 224.4,
+   "H": 35.5,
+   "S": 61.0
+  },
+  "v5": {
+   "lum": 182.6,
+   "lum_std": 39.2,
+   "p10": 108.3,
+   "p90": 221.2,
+   "H": 35.4,
+   "S": 60.8
+  },
+  "local_contrast_16px": {
+   "centre": {
+    "vanilla_std": 7.01,
+    "remaster_std": 7.57,
+    "ratio": 1.08,
+    "px": 99949
+   },
+   "left flank": {
+    "vanilla_std": 11.11,
+    "remaster_std": 10.69,
+    "ratio": 0.962,
+    "px": 22101
+   },
+   "lower right": {
+    "vanilla_std": 6.99,
+    "remaster_std": 7.62,
+    "ratio": 1.09,
+    "px": 45170
+   },
+   "upper middle": {
+    "vanilla_std": 9.91,
+    "remaster_std": 10.08,
+    "ratio": 1.017,
+    "px": 21822
+   },
+   "all interior": {
+    "vanilla_std": 8.05,
+    "remaster_std": 8.35,
+    "ratio": 1.037,
+    "px": 118831
+   }
+  },
+  "mottling_amp": 1.125,
+  "params": {
+   "s": 0.95,
+   "deep": 0.04,
+   "floorL": 130.0,
+   "dsh": -0.06,
+   "thin": 0.44,
+   "thick": 0.28,
+   "dsig": 0.36,
+   "minsz": 2,
+   "rimmix": 0.0
+  }
+ }
+}
