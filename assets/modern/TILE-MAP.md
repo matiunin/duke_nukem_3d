@@ -69,3 +69,4 @@ Files in `fx/`. Method: deterministic procedural upscale of the vanilla tile; si
 | fx/ | fire2310-t2310/t2312/t2313/t2314-v6 (+batch1 contact, GIFs) | FIRE 2310 +0, +2..+4 |
 | fx/ | coolexplosion1-t1360/t1361-v4, t1362..t1364-v5 (+p1 contact, anim) | COOLEXPLOSION1 1360 +0..+4 |
 | fx/ | fire2310-t2315/2316/2318/2319/2322/2323-v6 | FIRE 2310 +5,+6,+8,+9,+12,+13 |
+| duke/ | duke-shoot-f0-t1405-v5.2 (+contact) | DUKE SHOOT 1405 |
